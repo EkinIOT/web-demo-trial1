@@ -14,10 +14,10 @@ from contextlib import redirect_stdout, chdir
 from pathlib import Path
 from typing import Any
 
-NB_DIR = Path(os.environ.get("DEL_NB_DIR", "../notebooks")).resolve()
+NB_DIR = Path(os.environ.get("DEL_NB_DIR", "notebooks")).resolve()
 # folder yang menjadi CWD saat eksekusi notebook (agar '../data' benar).
 # default: parent dari lokasi artifact. Override via DEL_NB_CWD.
-_DATA_DIR = Path(os.environ.get("DEL_DATA_DIR", "../data")).resolve()
+_DATA_DIR = Path(os.environ.get("DEL_DATA_DIR", "data")).resolve()
 NB_CWD = Path(os.environ.get("DEL_NB_CWD", str(_DATA_DIR.parent / "notebooks"))).resolve()
 
 
